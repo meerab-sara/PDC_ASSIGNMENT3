@@ -40,3 +40,4 @@
 - Milestone 45: Explain 4-element local recvBuf allocation per rank
 - Milestone 46: Detail root sendBuf initialization with values 1 to 16
 - Milestone 47: Document Root Rank 0 initial dataset console output
+- Milestone 48: Explain MPI.COMM_WORLD.Scatter distribution across ranks
