@@ -3,3 +3,4 @@
 - Milestone 8: Add MPJ Express v0.44 extraction and directory notes
 - Milestone 9: Explain MPJ_HOME environment variable configuration
 - Milestone 10: Detail Eclipse dropins debugger JAR placement
+- Milestone 11: Document Eclipse -clean startup flag for plugin loading
