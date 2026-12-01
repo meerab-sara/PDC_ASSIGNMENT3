@@ -11,3 +11,4 @@
 - Milestone 16: Detail MPJExpress Application Run Configuration setup
 - Milestone 17: Document multicore device selection in MPJ Parameters
 - Milestone 18: Explain PingPong package and class structure
+- Milestone 19: Document MPI.Init initialization in PingPong
