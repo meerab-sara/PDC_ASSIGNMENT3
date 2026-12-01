@@ -77,3 +77,4 @@
 - Milestone 82: Document Process 0 received counter verification log
 - Milestone 83: Detail clean termination message upon reaching threshold
 - Milestone 84: Explain MPI.Finalize cleanup in PingPong
+- Milestone 85: Document multicore execution with np=2 for PingPong
