@@ -22,3 +22,4 @@
 - Milestone 27: Document Process 0 outgoing counter console logging
 - Milestone 28: Explain blocking Recv call on Process 1
 - Milestone 29: Detail counter increment operation inside Process 1
+- Milestone 30: Document Process 1 incremented counter console logging
