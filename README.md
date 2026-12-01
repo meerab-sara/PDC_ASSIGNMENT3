@@ -97,3 +97,4 @@
 - Milestone 102: Detail MPI.COMM_WORLD.Gather aggregation to Root
 - Milestone 103: Verify root finalBuf reconstruction of 16 doubled elements
 - Milestone 104: Document final gathered array [2..32] output on Root
+- Milestone 105: Explain MPI.Finalize resource release in ScatterGather
