@@ -70,3 +70,4 @@
 - Milestone 75: Detail while loop condition checking counter threshold
 - Milestone 76: Explain blocking Send call from Process 0 to Process 1
 - Milestone 77: Document Process 0 outgoing counter console logging
+- Milestone 78: Explain blocking Recv call on Process 1
