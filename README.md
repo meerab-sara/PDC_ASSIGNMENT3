@@ -9,3 +9,4 @@
 - Milestone 14: Document linking external mpj.jar to Build Path
 - Milestone 15: Explain verifying mpi package imports in Eclipse
 - Milestone 16: Detail MPJExpress Application Run Configuration setup
+- Milestone 17: Document multicore device selection in MPJ Parameters
