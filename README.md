@@ -96,3 +96,4 @@
 - Milestone 101: Explain per-rank local doubled values console output
 - Milestone 102: Detail MPI.COMM_WORLD.Gather aggregation to Root
 - Milestone 103: Verify root finalBuf reconstruction of 16 doubled elements
+- Milestone 104: Document final gathered array [2..32] output on Root
