@@ -12,3 +12,4 @@
 - Milestone 17: Document multicore device selection in MPJ Parameters
 - Milestone 18: Explain PingPong package and class structure
 - Milestone 19: Document MPI.Init initialization in PingPong
+- Milestone 20: Detail COMM_WORLD rank and size retrieval
