@@ -27,3 +27,4 @@
 - Milestone 32: Document Process 0 received counter verification log
 - Milestone 33: Detail clean termination message upon reaching threshold
 - Milestone 34: Explain MPI.Finalize cleanup in PingPong
+- Milestone 35: Document multicore execution with np=2 for PingPong
