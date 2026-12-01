@@ -57,3 +57,4 @@
 - Milestone 62: Add instructions for creating Assignment3_PDC project
 - Milestone 63: Note removal of module-info.java for Java compatibility
 - Milestone 64: Document linking external mpj.jar to Build Path
+- Milestone 65: Explain verifying mpi package imports in Eclipse
