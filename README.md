@@ -76,3 +76,4 @@
 - Milestone 81: Explain return Send call from Process 1 to Process 0
 - Milestone 82: Document Process 0 received counter verification log
 - Milestone 83: Detail clean termination message upon reaching threshold
+- Milestone 84: Explain MPI.Finalize cleanup in PingPong
