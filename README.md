@@ -23,3 +23,4 @@
 - Milestone 28: Explain blocking Recv call on Process 1
 - Milestone 29: Detail counter increment operation inside Process 1
 - Milestone 30: Document Process 1 incremented counter console logging
+- Milestone 31: Explain return Send call from Process 1 to Process 0
