@@ -78,3 +78,4 @@
 - Milestone 83: Detail clean termination message upon reaching threshold
 - Milestone 84: Explain MPI.Finalize cleanup in PingPong
 - Milestone 85: Document multicore execution with np=2 for PingPong
+- Milestone 86: Add verification notes for 0 to 10 ping-pong output
