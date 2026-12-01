@@ -15,3 +15,4 @@
 - Milestone 20: Detail COMM_WORLD rank and size retrieval
 - Milestone 21: Explain 2-process validation guard in PingPong
 - Milestone 22: Document message counter buffer initialization
+- Milestone 23: Explain threshold limit configuration for 10 iterations
