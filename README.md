@@ -85,3 +85,4 @@
 - Milestone 90: Explain ScatterGatherDouble class and package setup
 - Milestone 91: Document MPI.Init and communicator setup in ScatterGather
 - Milestone 92: Detail unitSize=4 and root=0 configuration parameters
+- Milestone 93: Explain 4-process validation check before execution
