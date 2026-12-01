@@ -83,3 +83,4 @@
 - Milestone 88: Detail debug port 8000 configuration in Debug Settings
 - Milestone 89: Document Eclipse Debug Perspective thread inspection
 - Milestone 90: Explain ScatterGatherDouble class and package setup
+- Milestone 91: Document MPI.Init and communicator setup in ScatterGather
