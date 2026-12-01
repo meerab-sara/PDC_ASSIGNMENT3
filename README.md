@@ -65,3 +65,4 @@
 - Milestone 70: Detail COMM_WORLD rank and size retrieval
 - Milestone 71: Explain 2-process validation guard in PingPong
 - Milestone 72: Document message counter buffer initialization
+- Milestone 73: Explain threshold limit configuration for 10 iterations
