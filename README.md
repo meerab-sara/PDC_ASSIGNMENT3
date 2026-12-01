@@ -2,3 +2,4 @@
 - Milestone 7: Document JDK installation and system PATH setup
 - Milestone 8: Add MPJ Express v0.44 extraction and directory notes
 - Milestone 9: Explain MPJ_HOME environment variable configuration
+- Milestone 10: Detail Eclipse dropins debugger JAR placement
