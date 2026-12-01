@@ -72,3 +72,4 @@
 - Milestone 77: Document Process 0 outgoing counter console logging
 - Milestone 78: Explain blocking Recv call on Process 1
 - Milestone 79: Detail counter increment operation inside Process 1
+- Milestone 80: Document Process 1 incremented counter console logging
