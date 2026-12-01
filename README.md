@@ -88,3 +88,4 @@
 - Milestone 93: Explain 4-process validation check before execution
 - Milestone 94: Document heap allocation of 16-element sendBuf and finalBuf
 - Milestone 95: Explain 4-element local recvBuf allocation per rank
+- Milestone 96: Detail root sendBuf initialization with values 1 to 16
