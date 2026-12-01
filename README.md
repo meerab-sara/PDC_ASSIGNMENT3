@@ -92,3 +92,4 @@
 - Milestone 97: Document Root Rank 0 initial dataset console output
 - Milestone 98: Explain MPI.COMM_WORLD.Scatter distribution across ranks
 - Milestone 99: Verify 4-element chunk assignment per worker process
+- Milestone 100: Document local array element doubling loop
