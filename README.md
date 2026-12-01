@@ -37,3 +37,4 @@
 - Milestone 42: Detail unitSize=4 and root=0 configuration parameters
 - Milestone 43: Explain 4-process validation check before execution
 - Milestone 44: Document heap allocation of 16-element sendBuf and finalBuf
+- Milestone 45: Explain 4-element local recvBuf allocation per rank
