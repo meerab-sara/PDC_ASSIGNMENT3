@@ -63,3 +63,4 @@
 - Milestone 68: Explain PingPong package and class structure
 - Milestone 69: Document MPI.Init initialization in PingPong
 - Milestone 70: Detail COMM_WORLD rank and size retrieval
+- Milestone 71: Explain 2-process validation guard in PingPong
