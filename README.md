@@ -42,3 +42,4 @@
 - Milestone 47: Document Root Rank 0 initial dataset console output
 - Milestone 48: Explain MPI.COMM_WORLD.Scatter distribution across ranks
 - Milestone 49: Verify 4-element chunk assignment per worker process
+- Milestone 50: Document local array element doubling loop
