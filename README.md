@@ -68,3 +68,4 @@
 - Milestone 73: Explain threshold limit configuration for 10 iterations
 - Milestone 74: Document MPI message tag 99 usage for sync
 - Milestone 75: Detail while loop condition checking counter threshold
+- Milestone 76: Explain blocking Send call from Process 0 to Process 1
