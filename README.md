@@ -25,3 +25,4 @@
 - Milestone 30: Document Process 1 incremented counter console logging
 - Milestone 31: Explain return Send call from Process 1 to Process 0
 - Milestone 32: Document Process 0 received counter verification log
+- Milestone 33: Detail clean termination message upon reaching threshold
