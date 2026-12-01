@@ -81,3 +81,4 @@
 - Milestone 86: Add verification notes for 0 to 10 ping-pong output
 - Milestone 87: Explain breakpoint placement for MPJ debugger session
 - Milestone 88: Detail debug port 8000 configuration in Debug Settings
+- Milestone 89: Document Eclipse Debug Perspective thread inspection
