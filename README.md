@@ -43,3 +43,4 @@
 - Milestone 48: Explain MPI.COMM_WORLD.Scatter distribution across ranks
 - Milestone 49: Verify 4-element chunk assignment per worker process
 - Milestone 50: Document local array element doubling loop
+- Milestone 51: Explain per-rank local doubled values console output
