@@ -74,3 +74,4 @@
 - Milestone 79: Detail counter increment operation inside Process 1
 - Milestone 80: Document Process 1 incremented counter console logging
 - Milestone 81: Explain return Send call from Process 1 to Process 0
+- Milestone 82: Document Process 0 received counter verification log
