@@ -8,3 +8,4 @@
 - Milestone 13: Note removal of module-info.java for Java compatibility
 - Milestone 14: Document linking external mpj.jar to Build Path
 - Milestone 15: Explain verifying mpi package imports in Eclipse
+- Milestone 16: Detail MPJExpress Application Run Configuration setup
