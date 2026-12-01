@@ -14,3 +14,4 @@
 - Milestone 19: Document MPI.Init initialization in PingPong
 - Milestone 20: Detail COMM_WORLD rank and size retrieval
 - Milestone 21: Explain 2-process validation guard in PingPong
+- Milestone 22: Document message counter buffer initialization
