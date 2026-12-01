@@ -29,3 +29,4 @@
 - Milestone 34: Explain MPI.Finalize cleanup in PingPong
 - Milestone 35: Document multicore execution with np=2 for PingPong
 - Milestone 36: Add verification notes for 0 to 10 ping-pong output
+- Milestone 37: Explain breakpoint placement for MPJ debugger session
