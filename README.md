@@ -32,3 +32,4 @@
 - Milestone 37: Explain breakpoint placement for MPJ debugger session
 - Milestone 38: Detail debug port 8000 configuration in Debug Settings
 - Milestone 39: Document Eclipse Debug Perspective thread inspection
+- Milestone 40: Explain ScatterGatherDouble class and package setup
