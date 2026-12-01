@@ -50,3 +50,4 @@
 - Milestone 55: Explain MPI.Finalize resource release in ScatterGather
 - Milestone 56: Document multicore execution with np=4 for ScatterGather
 - Milestone 57: Document JDK installation and system PATH setup
+- Milestone 58: Add MPJ Express v0.44 extraction and directory notes
