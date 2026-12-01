@@ -4,3 +4,4 @@
 - Milestone 9: Explain MPJ_HOME environment variable configuration
 - Milestone 10: Detail Eclipse dropins debugger JAR placement
 - Milestone 11: Document Eclipse -clean startup flag for plugin loading
+- Milestone 12: Add instructions for creating Assignment3_PDC project
