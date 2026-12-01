@@ -94,3 +94,4 @@
 - Milestone 99: Verify 4-element chunk assignment per worker process
 - Milestone 100: Document local array element doubling loop
 - Milestone 101: Explain per-rank local doubled values console output
+- Milestone 102: Detail MPI.COMM_WORLD.Gather aggregation to Root
