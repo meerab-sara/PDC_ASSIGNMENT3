@@ -1,0 +1,100 @@
+# CS-426L Parallel and Distributed Computing - Assignment 3 
+- Milestone 7: Document JDK installation and system PATH setup
+- Milestone 8: Add MPJ Express v0.44 extraction and directory notes
+- Milestone 9: Explain MPJ_HOME environment variable configuration
+- Milestone 10: Detail Eclipse dropins debugger JAR placement
+- Milestone 11: Document Eclipse -clean startup flag for plugin loading
+- Milestone 12: Add instructions for creating Assignment3_PDC project
+- Milestone 13: Note removal of module-info.java for Java compatibility
+- Milestone 14: Document linking external mpj.jar to Build Path
+- Milestone 15: Explain verifying mpi package imports in Eclipse
+- Milestone 16: Detail MPJExpress Application Run Configuration setup
+- Milestone 17: Document multicore device selection in MPJ Parameters
+- Milestone 18: Explain PingPong package and class structure
+- Milestone 19: Document MPI.Init initialization in PingPong
+- Milestone 20: Detail COMM_WORLD rank and size retrieval
+- Milestone 21: Explain 2-process validation guard in PingPong
+- Milestone 22: Document message counter buffer initialization
+- Milestone 23: Explain threshold limit configuration for 10 iterations
+- Milestone 24: Document MPI message tag 99 usage for sync
+- Milestone 25: Detail while loop condition checking counter threshold
+- Milestone 26: Explain blocking Send call from Process 0 to Process 1
+- Milestone 27: Document Process 0 outgoing counter console logging
+- Milestone 28: Explain blocking Recv call on Process 1
+- Milestone 29: Detail counter increment operation inside Process 1
+- Milestone 30: Document Process 1 incremented counter console logging
+- Milestone 31: Explain return Send call from Process 1 to Process 0
+- Milestone 32: Document Process 0 received counter verification log
+- Milestone 33: Detail clean termination message upon reaching threshold
+- Milestone 34: Explain MPI.Finalize cleanup in PingPong
+- Milestone 35: Document multicore execution with np=2 for PingPong
+- Milestone 36: Add verification notes for 0 to 10 ping-pong output
+- Milestone 37: Explain breakpoint placement for MPJ debugger session
+- Milestone 38: Detail debug port 8000 configuration in Debug Settings
+- Milestone 39: Document Eclipse Debug Perspective thread inspection
+- Milestone 40: Explain ScatterGatherDouble class and package setup
+- Milestone 41: Document MPI.Init and communicator setup in ScatterGather
+- Milestone 42: Detail unitSize=4 and root=0 configuration parameters
+- Milestone 43: Explain 4-process validation check before execution
+- Milestone 44: Document heap allocation of 16-element sendBuf and finalBuf
+- Milestone 45: Explain 4-element local recvBuf allocation per rank
+- Milestone 46: Detail root sendBuf initialization with values 1 to 16
+- Milestone 47: Document Root Rank 0 initial dataset console output
+- Milestone 48: Explain MPI.COMM_WORLD.Scatter distribution across ranks
+- Milestone 49: Verify 4-element chunk assignment per worker process
+- Milestone 50: Document local array element doubling loop
+- Milestone 51: Explain per-rank local doubled values console output
+- Milestone 52: Detail MPI.COMM_WORLD.Gather aggregation to Root
+- Milestone 53: Verify root finalBuf reconstruction of 16 doubled elements
+- Milestone 54: Document final gathered array [2..32] output on Root
+- Milestone 55: Explain MPI.Finalize resource release in ScatterGather
+- Milestone 56: Document multicore execution with np=4 for ScatterGather
+- Milestone 57: Document JDK installation and system PATH setup
+- Milestone 58: Add MPJ Express v0.44 extraction and directory notes
+- Milestone 59: Explain MPJ_HOME environment variable configuration
+- Milestone 60: Detail Eclipse dropins debugger JAR placement
+- Milestone 61: Document Eclipse -clean startup flag for plugin loading
+- Milestone 62: Add instructions for creating Assignment3_PDC project
+- Milestone 63: Note removal of module-info.java for Java compatibility
+- Milestone 64: Document linking external mpj.jar to Build Path
+- Milestone 65: Explain verifying mpi package imports in Eclipse
+- Milestone 66: Detail MPJExpress Application Run Configuration setup
+- Milestone 67: Document multicore device selection in MPJ Parameters
+- Milestone 68: Explain PingPong package and class structure
+- Milestone 69: Document MPI.Init initialization in PingPong
+- Milestone 70: Detail COMM_WORLD rank and size retrieval
+- Milestone 71: Explain 2-process validation guard in PingPong
+- Milestone 72: Document message counter buffer initialization
+- Milestone 73: Explain threshold limit configuration for 10 iterations
+- Milestone 74: Document MPI message tag 99 usage for sync
+- Milestone 75: Detail while loop condition checking counter threshold
+- Milestone 76: Explain blocking Send call from Process 0 to Process 1
+- Milestone 77: Document Process 0 outgoing counter console logging
+- Milestone 78: Explain blocking Recv call on Process 1
+- Milestone 79: Detail counter increment operation inside Process 1
+- Milestone 80: Document Process 1 incremented counter console logging
+- Milestone 81: Explain return Send call from Process 1 to Process 0
+- Milestone 82: Document Process 0 received counter verification log
+- Milestone 83: Detail clean termination message upon reaching threshold
+- Milestone 84: Explain MPI.Finalize cleanup in PingPong
+- Milestone 85: Document multicore execution with np=2 for PingPong
+- Milestone 86: Add verification notes for 0 to 10 ping-pong output
+- Milestone 87: Explain breakpoint placement for MPJ debugger session
+- Milestone 88: Detail debug port 8000 configuration in Debug Settings
+- Milestone 89: Document Eclipse Debug Perspective thread inspection
+- Milestone 90: Explain ScatterGatherDouble class and package setup
+- Milestone 91: Document MPI.Init and communicator setup in ScatterGather
+- Milestone 92: Detail unitSize=4 and root=0 configuration parameters
+- Milestone 93: Explain 4-process validation check before execution
+- Milestone 94: Document heap allocation of 16-element sendBuf and finalBuf
+- Milestone 95: Explain 4-element local recvBuf allocation per rank
+- Milestone 96: Detail root sendBuf initialization with values 1 to 16
+- Milestone 97: Document Root Rank 0 initial dataset console output
+- Milestone 98: Explain MPI.COMM_WORLD.Scatter distribution across ranks
+- Milestone 99: Verify 4-element chunk assignment per worker process
+- Milestone 100: Document local array element doubling loop
+- Milestone 101: Explain per-rank local doubled values console output
+- Milestone 102: Detail MPI.COMM_WORLD.Gather aggregation to Root
+- Milestone 103: Verify root finalBuf reconstruction of 16 doubled elements
+- Milestone 104: Document final gathered array [2..32] output on Root
+- Milestone 105: Explain MPI.Finalize resource release in ScatterGather
