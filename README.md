@@ -39,3 +39,4 @@
 - Milestone 44: Document heap allocation of 16-element sendBuf and finalBuf
 - Milestone 45: Explain 4-element local recvBuf allocation per rank
 - Milestone 46: Detail root sendBuf initialization with values 1 to 16
+- Milestone 47: Document Root Rank 0 initial dataset console output
